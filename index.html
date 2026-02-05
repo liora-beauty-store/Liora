@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Liora Beauty — Boutique</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <h1>Liora<span>Beauty</span></h1>
+    </div>
+    <div class="actions">
+      <select id="lang">
+        <option value="fr">FR</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2 data-fr="Beauté naturelle, simplicité quotidienne" data-en="Natural beauty, simple daily care">Beauté naturelle, simplicité quotidienne</h2>
+        <p data-fr="Produits doux, efficaces et pensés pour votre peau." data-en="Gentle, effective products designed for your skin.">Produits doux, efficaces et pensés pour votre peau.</p>
+      </div>
+    </section>
+
+    <section id="products" class="grid"></section>
+
+    <aside id="cart">
+      <h2 data-fr="Panier" data-en="Cart">Panier</h2>
+      <ul id="cart-items"></ul>
+      <div id="cart-total">Total: 0,00 €</div>
+      <button id="checkout-btn" disabled data-fr="Passer au paiement" data-en="Checkout">Passer au paiement</button>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; Liora Beauty — <span data-fr="Tous droits réservés" data-en="All rights reserved">Tous droits réservés</span></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
